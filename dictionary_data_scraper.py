@@ -1,3 +1,13 @@
+""" # BETER ASYNC IMPLEMENTATION
+async def Asyncrunner(self):
+    async with aiohttp.ClientSession() as session:  # One session
+        tasks = [Workers.AsyncWorker().scrape(session, url) for url in full_domain]
+        results = await asyncio.gather(*tasks)
+        return results
+
+"""
+
+
 import os
 import re
 import sys
